@@ -1,0 +1,35 @@
+# ORDER|id|table|created-at|status|total
+# ITEM|order-id|food-id|name|description|price|available
+ORDER|2|2|2026-12-08T02:56:29.783983600|not ready|300.0
+ITEM|2|19|Pandan Juice|Cold drink with pandan flavor.|40.0|true
+ITEM|2|18|Java Rice|Fried rice with special seasoning.|45.0|true
+ITEM|2|17|Garlic Rice|Fried rice with garlic.|40.0|true
+ITEM|2|18|Java Rice|Fried rice with special seasoning.|45.0|true
+ITEM|2|19|Pandan Juice|Cold drink with pandan flavor.|40.0|true
+ITEM|2|22|Watermelon Juice|Fresh watermelon juice.|50.0|true
+ITEM|2|23|Iced Tea|Cold and sweet tea.|40.0|true
+ORDER|3|3|2026-12-08T02:56:35.761458600|not ready|640.0
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ITEM|3|23|Iced Tea|Cold and sweet tea.|40.0|true
+ORDER|6|6|2026-12-10T02:13:23.551088500|not ready|810.0
+ITEM|6|1|Adobong Manok|Chicken cooked with soy sauce, vinegar, and garlic.|120.0|true
+ITEM|6|2|Sinigang na Baboy|Pork soup with sour broth and vegetables.|110.0|true
+ITEM|6|3|Kare-Kare|Meat and vegetables cooked in peanut sauce.|110.0|true
+ITEM|6|4|Chicken Afritada|Chicken cooked with tomato sauce and vegetables.|130.0|true
+ITEM|6|3|Kare-Kare|Meat and vegetables cooked in peanut sauce.|110.0|true
+ITEM|6|2|Sinigang na Baboy|Pork soup with sour broth and vegetables.|110.0|true
+ITEM|6|1|Adobong Manok|Chicken cooked with soy sauce, vinegar, and garlic.|120.0|true

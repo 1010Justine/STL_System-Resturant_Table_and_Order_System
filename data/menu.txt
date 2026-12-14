@@ -1,0 +1,37 @@
+# id|name|description|price|available
+1|Adobong Manok|Chicken cooked with soy sauce, vinegar, and garlic.|120.0|true
+2|Sinigang na Baboy|Pork soup with sour broth and vegetables.|110.0|true
+3|Kare-Kare|Meat and vegetables cooked in peanut sauce.|110.0|false
+4|Chicken Afritada|Chicken cooked with tomato sauce and vegetables.|130.0|false
+5|Pork Menudo|Pork cooked with tomato sauce, potatoes, and carrots.|110.0|false
+6|Beef Caldereta|Beef cooked with tomato sauce and vegetables.|115.0|false
+7|Tinolang Manok|Chicken soup with ginger and vegetables.|120.0|false
+8|Pork Liempo|Grilled pork belly.|150.0|false
+9|Lumpiang Shanghai 8pcs|Fried rolls filled with ground pork.|120.0|false
+10|Pancit Bihon|Rice noodles with vegetables.|150.0|false
+11|Tortang Talong|Eggplant cooked with egg.|70.0|false
+12|Fried Chicken|Crispy fried chicken.|100.0|false
+13|Bicol Express|Pork cooked with coconut milk and chili.|130.0|false
+14|Bangus Sisig|Chopped milkfish with onions and spices.|100.0|false
+15|Lechon Kawali|Crispy fried pork belly.|125.0|false
+16|Plain Rice|Steamed white rice.|25.0|false
+17|Garlic Rice|Fried rice with garlic.|40.0|false
+18|Java Rice|Fried rice with special seasoning.|45.0|false
+19|Pandan Juice|Cold drink with pandan flavor.|40.0|false
+20|Calamansi Juice|Juice made with calamansi.|40.0|false
+21|Mango Juice|Sweet mango juice.|50.0|false
+22|Watermelon Juice|Fresh watermelon juice.|50.0|false
+23|Iced Tea|Cold and sweet tea.|40.0|false
+24|Coke|Cold Coca-Cola.|35.0|false
+25|Sprite|Cold lemon-lime soda.|35.0|false
+26|Royal|Cold orange soda.|35.0|false
+27|Mountain Dew|Cold citrus soda.|35.0|false
+28|Halo-Halo|Shaved ice with milk and sweet toppings.|60.0|false
+29|Leche Flan|Sweet egg custard with caramel.|80.0|false
+30|Maja Blanca|Sweet coconut pudding.|70.0|false
+31|Turon 3pcs|Fried banana rolls with sugar.|50.0|false
+32|Banana Cue 3pcs|Bananas coated with caramelized sugar.|50.0|false
+33|Ube Halaya|Sweet mashed purple yam.|80.0|false
+34|Puto 4pcs|Soft steamed rice cakes.|50.0|false
+35|Kutsinta 4pcs|Chewy and sweet rice cakes.|50.0|false
+36|Mango Float|Mango, cream, and graham dessert.|100.0|false

@@ -1,0 +1,6 @@
+# id|name|username|password
+S1|Jhoenel|jhopogi|jho
+6767|Justine|jjpogi|pogiako123
+S2|Shawn|shawnpogi|09813490490
+S3|Dwyane|duwen|badingsijho
+1111|Justine Bongat|jbjb|jbading
